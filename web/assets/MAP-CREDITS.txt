@@ -1,0 +1,5 @@
+Province boundary source: Miky Setiawan, indonesia-geojson-maps-38-province-514-cities, data/indonesia_province_38.geojson.
+https://github.com/mikysetiawan/indonesia-geojson-maps-38-province-514-cities
+Original administrative boundaries: RBI 1:50.000, Badan Informasi Geospasial (BIG), 2023-09-07; codes/names: Kemendagri. Repository license: CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+Puanara adjustments: extracted province names and MultiPolygon coordinates; matched three name variants to the study dataset; projected on canvas for indicator display. Not an official boundary map.
